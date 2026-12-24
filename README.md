@@ -12,7 +12,7 @@
 
 ## 安装
 
-1. 登录有权访问此私有仓库的 GitHub 账号，点击上方 **下载宠物包**。也可以在 Releases 的 **Assets** 中选择 `deepseek-whale.zip`。
+1. 点击上方 **下载宠物包**。也可以在 Releases 的 **Assets** 中选择 `deepseek-whale.zip`。
 2. 解压后，将包含 `pet.json` 和 `spritesheet.png` 的 `deepseek-whale` 文件夹复制到下表中的目录。如果没有 `pets` 文件夹，可以新建。若设置过 `CODEX_HOME`，请使用该目录下的 `pets` 文件夹。
 3. 在支持本地宠物的 ChatGPT 桌面端打开 **设置 → Pets**，刷新列表并选择 **DeepSeek 鲸鱼娘**。输入 `/pet` 显示或隐藏宠物。
 
